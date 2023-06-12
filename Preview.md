@@ -12,3 +12,7 @@
 
 # Postman
 * 다운로드 : https://www.postman.com/downloads/
+
+# slido 
+* https://slido.com/
+* Code : 
