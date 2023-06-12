@@ -1,1 +1,1 @@
-Welcome to the Meta wiki!
+안녕하세요~
