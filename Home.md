@@ -1,5 +1,3 @@
-안녕하세요~
-
 
 # Maven 설치
 * https://maven.apache.org/download.cgi?.
