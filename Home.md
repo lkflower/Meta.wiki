@@ -7,8 +7,9 @@
 * cmd 후 $mvn 명령어 실행
 
 # Spring App 실행
-* cmd 후 프로젝트 홈\target\디렉토리 이동
+* cmd 후 프로젝트 홈 디렉토리 이동
 ```
 $ mvn package 
-$java -jar study-0.0.1-SNAPSHOT.jar 
+
+$ java -jar target\study-0.0.1-SNAPSHOT.jar
 ```
