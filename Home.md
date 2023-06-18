@@ -9,5 +9,6 @@
 # Spring App 실행
 * cmd 후 프로젝트 홈\target\디렉토리 이동
 ```
+$ mvn pacake 
 $java -jar study-0.0.1-SNAPSHOT.jar 
 ```
